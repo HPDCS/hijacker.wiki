@@ -1,4 +1,4 @@
-# @Simone/ideas (Work In Progress)
+# Simone/ideas (Work In Progress)
 
 ## High-level overview
 
@@ -103,10 +103,19 @@ Pros                                               | Cons
 Allows to use other LLVM modules and services      | Requires an Assembly to LLVM-IR translator
 Useful for future research in HS                   | Requires a target-independent LLVM IR
 
+Other useful links:
+
+- [LLVM Introduction](http://www.aosabook.org/en/llvm.html)
+- [How to get started with the LLVM C API](https://pauladamsmith.com/blog/2015/01/how-to-get-started-with-llvm-c-api.html)
+- [Polly - GPGPU Code Generation](http://polly.llvm.org/documentation/gpgpucodegen.html)
+- [Tutorial: Creating an LLVM Backend for the Cpu0 Architecture](https://jonathan2251.github.io/lbd/index.html)
+- [MC-Semantics](https://github.com/trailofbits/mcsema)
+
 #### Other IRs
 
 - [mao](https://code.google.com/p/mao/)
 - [REIL](http://zynamics.com/downloads/csw09.pdf)
 - [Automatic Generation of Assembly to IR Translators Using Compilers](https://seclab.cs.sunysb.edu/seclab/pubs/amasbt15.pdf)
-- ...
+- [libbeauty](https://github.com/jcdutton/libbeauty)
+- [Retargetable Decompiler](https://retdec.com/publications/)
 
